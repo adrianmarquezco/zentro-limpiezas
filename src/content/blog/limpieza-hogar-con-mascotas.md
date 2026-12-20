@@ -4,7 +4,7 @@ description: "Los productos con fenol, amoníaco o aceites de pino concentrados 
 metaDescription: "Los productos con fenol, amoníaco o aceites de pino concentrados pueden ser peligrosos para perros y gatos, que se lamen las patas tras pisarlos."
 image: '/images/blog/limpieza-hogar-con-mascotas.webp'
 datePublished: "2026-01-15"
-dateModified: "2026-08-26"
+dateModified: "2026-12-20"
 category: "consejos"
 readingTime: 6
 tags: ["mascotas", "perros", "gatos", "pelo mascota", "ecológico"]
@@ -18,6 +18,8 @@ faqs:
     a: "Con mascotas, la limpieza de mantenimiento (barrer/aspirar pelo) debe ser más frecuente: 2-3 veces por semana en lugar de una. La limpieza a fondo profunda conviene cada 2-3 meses en vez de los 4-6 meses habituales. El pelo de mascota se acumula detrás de muebles, en rodapiés y en ventilaciones de forma mucho más rápida."
   - q: "¿Puede venir el equipo de limpieza si tengo mascota en casa?"
     a: "Sí. Lo ideal es que la mascota esté en una habitación o en otra zona mientras se limpia, para facilitar el trabajo y evitar que el animal se estrese. Si la mascota está suelta, hay que indicarlo antes para que el equipo sepa con qué trato manejar la situación. En ningún caso se usan productos incompatibles con mascotas sin informar antes."
+  - q: "¿El Pinol sirve para quitar el olor a orina de mascota?"
+    a: "No lo recomendamos. El Pinol y otros limpiadores con aceites de pino concentrados son justo el tipo de producto a evitar con perros o gatos en casa: pueden ser tóxicos para ellos, sobre todo porque se lamen las patas después de pisar el suelo. Para neutralizar el olor de forma segura, la combinación de vinagre blanco diluido y bicarbonato sódico funciona igual de bien; si la mancha ya está seca, un producto enzimático específico para mascotas es más eficaz."
 ---
 
 > **En resumen:**

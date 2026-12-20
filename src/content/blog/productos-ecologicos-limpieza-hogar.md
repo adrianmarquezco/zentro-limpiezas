@@ -4,7 +4,7 @@ description: "Solo certificaciones como la Ecolabel europea, el Nordic Swan o el
 metaDescription: "Solo certificaciones como la Ecolabel europea o el Nordic Swan garantizan que un producto de limpieza es realmente ecológico; 'natural' no lo garantiza."
 image: '/images/blog/productos-ecologicos-limpieza-hogar.webp'
 datePublished: "2025-01-22"
-dateModified: "2026-05-31"
+dateModified: "2026-12-20"
 category: "consejos"
 readingTime: 12
 tags: ["ecológico", "productos limpieza", "sostenibilidad", "certificaciones"]
@@ -19,6 +19,10 @@ faqs:
     a: "Por unidad de venta, pueden costar más. Por uso real, no necesariamente. Los productos ecológicos suelen ser concentrados y requieren dilución, por lo que el coste por uso es similar al convencional o incluso menor. El bicarbonato, el vinagre y el jabón de Castilla son más baratos que los productos convencionales equivalentes para las mismas funciones."
   - q: "¿Qué productos de limpieza puedo hacer en casa?"
     a: "Los más útiles y sencillos: spray multiusos (agua + vinagre blanco al 50% + unas gotas de aceite esencial de lavanda o limón), limpiacristales (vinagre blanco y agua a partes iguales), desengrasante de cocina (jabón de Castilla diluido en agua con unas gotas de aceite esencial de limón), y antical para baños (ácido cítrico en polvo disuelto en agua, 1-2 cucharaditas por vaso)."
+  - q: "¿Qué productos de limpieza ecológicos tienen mejor impacto ambiental?"
+    a: "Los que cuentan con certificación Ecolabel europea, Nordic Swan o Ángel Azul, porque verifican de forma independiente la biodegradabilidad, la baja toxicidad acuática y la ausencia de sustancias de alta preocupación (SVHC). Entre los básicos caseros, el bicarbonato sódico, el vinagre blanco y el jabón de Castilla son los de menor impacto: son completamente biodegradables y no dejan residuos tóxicos en el agua."
+  - q: "¿Qué productos ecológicos recomendáis para un piso pequeño con presupuesto ajustado?"
+    a: "Los tres básicos (bicarbonato sódico, vinagre blanco y jabón de Castilla concentrado) cubren el 90% de las necesidades de un piso pequeño y, al usarse diluidos y venderse a granel en muchos supermercados, suelen salir más baratos por uso que comprar un producto distinto para cada superficie."
 ---
 
 > **En resumen:**
