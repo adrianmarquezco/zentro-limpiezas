@@ -4,6 +4,7 @@ description: "Só certificacións como a Ecolabel europea, o Nordic Swan ou o Á
 metaDescription: "Só certificacións como a Ecolabel europea ou o Nordic Swan garanten que un produto de limpeza é realmente ecolóxico; 'natural' non o garante."
 image: '/images/blog/productos-ecologicos-limpieza-hogar.webp'
 datePublished: "2025-01-22"
+dateModified: "2026-11-22"
 faqs:
   - q: "Os produtos de limpeza ecolóxicos son igual de eficaces que os convencionais?"
     a: "Para a maioría das tarefas domésticas, si. O bicarbonato elimina a graxa e desodoriza; o vinagre branco quita o calcario e limpa os cristais; o xabón de Castela diluído frega solos e superficies. As diferenzas aparecen en situacións moi concretas de suciedade extrema ou incrustada, onde os produtos industriais convencionais teñen máis potencia química. Para o mantemento doméstico regular, os ecolóxicos son completamente equivalentes."

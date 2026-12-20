@@ -4,6 +4,7 @@ description: "O inverno húmido de Galicia favorece o mofo en recunchos pouco il
 metaDescription: "O inverno húmido de Galicia favorece o mofo e a condensación nas fiestras, polo que a limpeza de primavera é tamén unha revisión de danos."
 image: '/images/blog/limpieza-primavera-galicia.webp'
 datePublished: "2025-03-20"
+dateModified: "2026-11-22"
 faqs:
   - q: "Por que é importante facer a limpeza de primavera en Galicia?"
     a: "En Galicia o inverno húmido e con pouca ventilación favorece a acumulación de mofo en recunchos pouco iluminados, condensación nas fiestras, e acumulación de po e humidade en téxtiles e mobles. A limpeza de primavera é tamén unha revisión de danos: manchas de humidade nas paredes, xuntas de fiestras deterioradas, ou mofo incipiente que, se non se trata, se estende."
