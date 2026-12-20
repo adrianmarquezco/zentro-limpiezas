@@ -4,7 +4,7 @@ description: "Desde 55€ empieza la limpieza de un piso en Galicia, aunque el p
 metaDescription: "Desde 55€ empieza la limpieza de un piso en Galicia, aunque el precio final depende del tamaño, el estado y la frecuencia elegida."
 image: '/images/blog/cuanto-cuesta-limpieza-hogar.webp'
 datePublished: "2026-04-01"
-dateModified: "2026-10-07"
+dateModified: "2026-12-20"
 category: "precios"
 readingTime: 10
 tags: ["precios", "coste limpieza", "presupuesto", "Galicia"]
@@ -19,6 +19,10 @@ faqs:
     a: "La limpieza fin de obra tras una reforma parcial empieza desde 120-180 €. Para una reforma integral de un piso de 60-90 m² el precio está entre 200 y 400 €. El precio final depende del estado real de la obra y los materiales instalados."
   - q: "¿Cómo se calcula el precio de una limpieza periódica?"
     a: "El precio depende del tamaño del piso, la frecuencia elegida (semanal, quincenal o mensual) y si tienes mascotas. Un piso de 50-70 m² con limpieza quincenal suele costar entre 55 y 65 € por visita. Damos presupuesto en menos de 24 horas sin visita obligatoria."
+  - q: "¿Cuánto cuesta limpiar un piso de 100 m²?"
+    a: "Para un piso de 100 m² el precio orientativo de limpieza puntual está entre 90 y 130 €, según el estado del inmueble. En limpieza periódica, el precio por visita baja a partir de 85 €. Te damos presupuesto cerrado en menos de 24h sin necesidad de visita previa."
+  - q: "¿Cuánto cuesta limpiar un piso de 70 m²?"
+    a: "Para un piso de 70 m² el precio orientativo de limpieza puntual está entre 60 y 90 €. En servicio periódico quincenal, el precio por visita suele rondar los 55-65 €, en línea con lo que cuesta un piso de tamaño similar."
 ---
 
 > **En resumen:**

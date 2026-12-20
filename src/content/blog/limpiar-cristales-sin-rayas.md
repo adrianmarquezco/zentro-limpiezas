@@ -4,7 +4,7 @@ description: "Las rayas en los cristales casi nunca son culpa del producto: apar
 metaDescription: "Las rayas en los cristales casi nunca son culpa del producto: aparecen por un trapo abrasivo, limpiar en seco o secar con papel de cocina."
 image: '/images/blog/limpiar-cristales-sin-rayas.webp'
 datePublished: "2025-05-18"
-dateModified: "2026-05-31"
+dateModified: "2026-12-20"
 category: "consejos"
 readingTime: 5
 faqs:
@@ -16,6 +16,8 @@ faqs:
     a: "En interiores, cada 4-8 semanas es suficiente. En exteriores en la costa gallega (Ferrol, Cedeira, Valdoviño, Ares), la salinidad y la humedad requieren limpiar cada 3-4 semanas para evitar que la cal penetre el vidrio y se vuelva muy difícil de eliminar."
   - q: "¿Se pueden limpiar ventanas en altura sin andamios?"
     a: "Sí. Con pértigas telescópicas se pueden alcanzar ventanas de 2º o 3º piso desde el suelo. Para alturas mayores o fachadas acristaladas se valora el acceso en cada caso. En la mayoría de viviendas unifamiliares y pisos, la pértiga es suficiente sin necesidad de medios especiales."
+  - q: "¿Qué limpiacristales recomendáis para no dejar rayas?"
+    a: "El producto casi nunca es el problema — la técnica sí. Recomendamos vinagre blanco diluido 1:1 con agua en spray (funciona igual que un limpiacristales comercial y es ecológico), aplicado con un paño de microfibra y repasado con un segundo paño de microfibra seco, o con rasqueta de goma en ventanas grandes. El papel de cocina o el periódico dejan fibras que se ven a contraluz; evítalos."
 tags: ["cristales", "ventanas", "técnica profesional", "trucos"]
 lang: "es"
 ---
