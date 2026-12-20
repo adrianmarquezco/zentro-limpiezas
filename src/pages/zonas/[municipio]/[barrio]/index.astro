@@ -86,43 +86,21 @@ const schemaFAQ = {
   })),
 };
 
-// minPrice debe ser de tipo Number en JSON-LD (schema.org/minPrice exige Number, no Text:
-// https://schema.org/minPrice), o Google Rich Results Test lo marca como error de validación.
-const parsedPrice = barrio.precioDesde
-  ? Number(barrio.precioDesde.replace(/[^\d.,]/g, '').replace(',', '.'))
-  : undefined;
-const numericPrice = parsedPrice !== undefined && !Number.isNaN(parsedPrice) ? parsedPrice : undefined;
-
-const schemaLocal = {
-  '@context': 'https://schema.org',
-  '@type': 'Service',
-  serviceType: 'Cleaning Service',
+// Se incrusta como `makesOffer` dentro del LocalBusiness que ya emite BaseLayout, en vez de
+// como bloque "Service" independiente: Google no tiene resultado enriquecido para "Service"
+// suelto, así que un nodo así siempre sale "no elegible" en el Rich Results Test pase lo que
+// pase dentro, y anidado aquí deja de evaluarse como entidad aparte sin perder el dato.
+const pageOffer = {
   name: `Limpieza en ${barrio.nombre}, ${municipio.nombre}`,
   description: `Servicio de limpieza profesional en ${barrio.nombre}, ${municipio.nombre}`,
   url: canonical,
-  provider: { '@type': 'LocalBusiness', '@id': `${BUSINESS.url}/#business`, name: BUSINESS.name },
-  areaServed: {
-    '@type': 'Place',
-    name: `${barrio.nombre}, ${municipio.nombre}, Galicia`,
-  },
-  ...(numericPrice ? {
-    offers: {
-      '@type': 'Offer',
-      priceCurrency: 'EUR',
-      availability: 'https://schema.org/InStock',
-      priceSpecification: {
-        '@type': 'PriceSpecification',
-        minPrice: numericPrice,
-        priceCurrency: 'EUR',
-      },
-    },
-  } : {}),
+  price: barrio.precioDesde,
+  areaServed: [{ '@type': 'Place', name: `${barrio.nombre}, ${municipio.nombre}, Galicia` }],
 };
 ---
 
-<BaseLayout {title} {description} {canonical} {ogImage} lang="es" hreflangEs={canonical} {hreflangGl}>
+<BaseLayout {title} {description} {canonical} {ogImage} lang="es" hreflangEs={canonical} {hreflangGl} {pageOffer}>
   <script type="application/ld+json" set:html={JSON.stringify(schemaFAQ)} />
-  <script type="application/ld+json" set:html={JSON.stringify(schemaLocal)} />
 
   <Breadcrumbs crumbs={breadcrumbs} dark={true} />
   <WhatsAppFloat />

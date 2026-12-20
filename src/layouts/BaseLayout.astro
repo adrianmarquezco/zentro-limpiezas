@@ -21,6 +21,14 @@ interface Props {
   schema?: object;
   pageType?: 'WebPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage' | 'BlogPosting';
   preloadHero?: boolean;
+  pageOffer?: {
+    name: string;
+    description: string;
+    url: string;
+    price?: string;
+    image?: string;
+    areaServed?: Array<{ '@type': string; name: string }>;
+  };
 }
 
 const {
@@ -38,6 +46,7 @@ const {
   schema,
   pageType = 'WebPage',
   preloadHero = false,
+  pageOffer,
 } = Astro.props;
 
 // Los títulos largos se truncan en Google: se quita la marca cuando no caben en 65 caracteres
@@ -147,7 +156,7 @@ const altLangUrl = lang === 'gl' ? hreflangEs : hreflangGl;
   )}
 
   <!-- Schema global -->
-  <SchemaLocalBusiness />
+  <SchemaLocalBusiness pageOffer={pageOffer} />
   {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 </head>
 
