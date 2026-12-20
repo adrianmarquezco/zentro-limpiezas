@@ -4,6 +4,7 @@ description: "Unha limpeza de fin de obra dun piso de 80 m² con reforma integra
 metaDescription: "Unha limpeza de fin de obra dun piso de 80 m² con reforma integral leva entre 4 e 8 horas cun equipo de 2-3 persoas e materiais específicos."
 image: '/images/blog/limpieza-fin-de-obra-guia.webp'
 datePublished: "2025-02-05"
+dateModified: "2026-11-22"
 faqs:
   - q: "Cando se fai a limpeza de fin de obra?"
     a: "A limpeza de fin de obra fáise cando todos os gremios remataron o seu traballo e xa non vai entrar máis persoal de construción. Se se fai antes, haberá que repetila cando menos parcialmente. Para obras longas, pódese facer unha limpeza de desescombro a metade da obra e a limpeza final ao rematar."

@@ -4,6 +4,7 @@ description: "Unha vivenda de 80 m² leva entre 3 e 5 horas con dúas persoas li
 metaDescription: "Unha vivenda de 80 m² leva entre 3 e 5 horas con dúas persoas limpando a fondo, ou o dobre en solitario."
 image: '/images/blog/como-limpiar-el-piso-a-fondo.webp'
 datePublished: "2025-01-15"
+dateModified: "2026-11-22"
 tags: ["limpeza vivenda", "consellos", "limpeza a fondo"]
 lang: "gl"
 slugEs: "como-limpiar-el-piso-a-fondo"
