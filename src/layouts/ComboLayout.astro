@@ -1,7 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '@/components/layout/Breadcrumbs.astro';
-import SchemaService from '@/components/schema/SchemaService.astro';
 import SchemaFAQ from '@/components/schema/SchemaFAQ.astro';
 import CTASection from '@/components/sections/CTASection.astro';
 import WhatsAppFloat from '@/components/ui/WhatsAppFloat.astro';
@@ -31,8 +30,13 @@ const {
 } = Astro.props;
 ---
 
-<BaseLayout {title} {description} {canonical} {lang} {hreflangEs} {hreflangGl} {ogImage}>
-  <SchemaService name={serviceName} description={serviceDesc} url={canonical} price={price} {areaServed} image={ogImage} />
+<BaseLayout
+  {title} {description} {canonical} {lang} {hreflangEs} {hreflangGl} {ogImage}
+  pageOffer={{
+    name: serviceName, description: serviceDesc, url: canonical, price, image: ogImage,
+    areaServed: areaServed?.map(n => ({ '@type': 'City', name: n })),
+  }}
+>
   {faqs.length > 0 && <SchemaFAQ faqs={faqs} />}
   <Breadcrumbs crumbs={breadcrumbs} dark={true} />
   <slot />

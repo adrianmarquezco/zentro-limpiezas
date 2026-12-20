@@ -1,6 +1,55 @@
 ---
 import { BUSINESS } from '@/data/config';
 
+// Oferta específica de la página actual (servicio, combo o barrio), si la hay. Se incrusta
+// dentro de este mismo nodo LocalBusiness vía `makesOffer` en lugar de emitirse como un
+// bloque <script> independiente de tipo "Service": Google no tiene ningún resultado
+// enriquecido para el tipo "Service" por sí solo (solo para LocalBusiness), así que un nodo
+// Service suelto siempre se marca como "no elegible" en el Rich Results Test — pase lo que
+// pase dentro. Anidado aquí, deja de evaluarse como entidad independiente y el dato (precio,
+// área, descripción) se conserva igual para quien lea el JSON-LD (incluida la IA).
+interface PageOffer {
+  name: string;
+  description: string;
+  url: string;
+  price?: string;
+  image?: string;
+  areaServed?: Array<{ '@type': string; name: string }>;
+}
+interface Props {
+  pageOffer?: PageOffer;
+}
+const { pageOffer } = Astro.props as Props;
+
+// minPrice debe ser de tipo Number en JSON-LD (schema.org/minPrice exige Number, no Text:
+// https://schema.org/minPrice), o se marca como error de validación.
+const parsedPrice = pageOffer?.price
+  ? Number(pageOffer.price.replace(/[^\d.,]/g, '').replace(',', '.'))
+  : undefined;
+const numericPrice = parsedPrice !== undefined && !Number.isNaN(parsedPrice) ? parsedPrice : undefined;
+
+const makesOffer = pageOffer ? [{
+  '@type': 'Offer',
+  priceCurrency: 'EUR',
+  availability: 'https://schema.org/InStock',
+  ...(numericPrice ? {
+    priceSpecification: {
+      '@type': 'PriceSpecification',
+      minPrice: numericPrice,
+      priceCurrency: 'EUR',
+    },
+  } : {}),
+  itemOffered: {
+    '@type': 'Service',
+    serviceType: 'Cleaning Service',
+    name: pageOffer.name,
+    description: pageOffer.description,
+    url: pageOffer.url,
+    ...(pageOffer.image ? { image: pageOffer.image } : {}),
+    ...(pageOffer.areaServed ? { areaServed: pageOffer.areaServed } : {}),
+  },
+}] : undefined;
+
 const schema = {
   '@context': 'https://schema.org',
   // LocalBusiness ya es un subtipo de Organization en schema.org, pero se declara también
@@ -73,6 +122,7 @@ const schema = {
       'Desinfección de viviendas y locales',
     ].map(n => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n } })),
   },
+  ...(makesOffer ? { makesOffer } : {}),
 };
 ---
 <script type="application/ld+json" set:html={JSON.stringify(schema)} />
